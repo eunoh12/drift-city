@@ -1,1 +1,1 @@
-{"name":"drift-city-online","version":"1.0.0","main":"server.js","scripts":{"start":"cp game3.html index.html && node 'server (2).js'"},"engines":{"node":">=18"},"dependencies":{"socket.io":"^4.8.1"}}
+{"name":"drift-city-online","version":"1.0.0","main":"server.js","scripts":{"start":"cp \"$(ls -v game*.html | tail -n 1)\" index.html && node 'server (2).js'"},"engines":{"node":">=18"},"dependencies":{"socket.io":"^4.8.1"}}
